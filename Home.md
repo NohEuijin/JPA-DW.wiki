@@ -31,7 +31,7 @@
     - [리뷰작성(결제완료후) WIKI로 이동](#리뷰작성결제완료후-wiki로-이동)
 
 <a href="https://github.com/NohEuijin/JPA-DW/wiki/%F0%9F%90%B6%EA%B3%B5%EC%A7%80%EC%82%AC%ED%95%AD"> 
-[공지사항 WIKI로 이동]
+* [공지사항 WIKI로 이동]
 </a>
 <br>
 <a href="https://github.com/NohEuijin/RedMedicine2/wiki/%EC%83%81%EB%8B%B4%EC%82%AC%EB%93%B1%EB%A1%9D"> 
