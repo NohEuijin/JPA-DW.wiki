@@ -30,6 +30,30 @@
     - [카카오(결제) WIKI로 이동](#카카오결제-wiki로-이동)
     - [리뷰작성(결제완료후) WIKI로 이동](#리뷰작성결제완료후-wiki로-이동)
 
+<a href="https://github.com/NohEuijin/JPA-DW.wiki.git"> 
+📄메인페이지 WIKI 이동 
+</a>
+<br><br>
+<a href="https://github.com/NohEuijin/RedMedicine2/wiki/%EC%83%81%EB%8B%B4%EC%82%AC%EB%93%B1%EB%A1%9D"> 
+📄상담사등록 WIKI 이동
+</a>
+<br><br>
+<a href="https://github.com/NohEuijin/RedMedicine2/wiki/%EC%83%81%EB%8B%B4%EC%82%AC%ED%94%84%EB%A1%9C%ED%95%84(%EB%AA%A9%EB%A1%9D%EB%B3%B4%EA%B8%B0)"> 
+📄상담사 프로필(목록) WIKI 이동
+</a>
+<br><br>
+<a href="https://github.com/NohEuijin/RedMedicine2/wiki/%EC%83%81%EB%8B%B4%EC%82%AC%ED%94%84%EB%A1%9C%ED%95%84(%EC%83%81%EC%84%B8%EB%B3%B4%EA%B8%B0)"> 
+📄상담사 프로필(상세보기) WIKI 이동
+</a>
+<br><br>
+<a href="https://github.com/NohEuijin/RedMedicine2/wiki/%EC%83%81%EB%8B%B4%EC%98%88%EC%95%BD-%ED%9A%8C%EC%9B%90%EA%B4%80%EB%A6%AC"> 
+📄상담 예약 회원 관리 WIKI 이동
+</a>
+<br><br>
+<a href="https://github.com/NohEuijin/RedMedicine2/wiki/%EC%A0%9C%ED%9C%B4%EB%93%B1%EB%A1%9D"> 
+📄제휴등록 WIKI 이동
+</a>
+
 ## 🔗팀 구성
 **Producer Git-hut Page 노의진**
 
