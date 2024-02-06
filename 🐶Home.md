@@ -14,11 +14,7 @@
 5. 활동을 체크 할 수 있는 **마이 페이지** 
 6. 사이트 관리를 위한 **관리자 페이지** 
 
-## 📖목차
-  - [팀 구성](#팀-구성)
-  - [페이지 흐름](#페이지-흐름도)
-  - [ERD구성](#erd구성)
-  - [Skill](#skill)
+## 📖 WIKI 목차
 <a href="https://github.com/NohEuijin/JPA-DW/wiki/%F0%9F%90%B6%EC%9E%90%EC%9C%A0%EA%B2%8C%EC%8B%9C%ED%8C%90"> 
 👣 자유게시판 WIKI로 이동
 </a><br>
