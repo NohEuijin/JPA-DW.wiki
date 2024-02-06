@@ -21,7 +21,7 @@
   - [Skill](#skill)
 <a href="https://github.com/NohEuijin/JPA-DW/wiki/%F0%9F%90%B6%EC%9E%90%EC%9C%A0%EA%B2%8C%EC%8B%9C%ED%8C%90"> 
 👣 [자유게시판 WIKI로 이동]
-</a><br><br>
+</a><br>
 <a href="https://github.com/NohEuijin/JPA-DW/wiki/%F0%9F%90%B6%EA%B3%B5%EC%A7%80%EC%82%AC%ED%95%AD"> 
 👣 [공지사항 WIKI로 이동]
 </a><br><br>
@@ -34,19 +34,18 @@
 <a href="https://github.com/NohEuijin/JPA-DW/wiki/%F0%9F%90%B6%EC%9E%A5%EB%B0%94%EA%B5%AC%EB%8B%88"> 
 👣 [장바구니 WIKI로 이동]
 </a><br><br>
-    - [장바구니(주문서 작성) WIKI로 이동](#장바구니결제-wiki로-이동)
-    - [장바구니(결제진행) WIKI로 이동](#장바구니결제진행-wiki로-이동)
-    - [카카오(결제) WIKI로 이동](#카카오결제-wiki로-이동)
+<a href="https://github.com/NohEuijin/JPA-DW/wiki/%F0%9F%90%B6%EC%9E%A5%EB%B0%94%EA%B5%AC%EB%8B%88-%ED%99%95%EC%9D%B8(%EC%A3%BC%EB%AC%B8%EC%84%9C-%EC%9E%91%EC%84%B1)"> 
+👣 [장바구니(주문서 작성) WIKI로 이동]
+</a><br><br>
+<a href="https://github.com/NohEuijin/JPA-DW/wiki/%F0%9F%90%B6%EC%9E%A5%EB%B0%94%EA%B5%AC%EB%8B%88(%EA%B2%B0%EC%A0%9C%EC%A7%84%ED%96%89)"> 
+👣 [장바구니(결제진행) WIKI로 이동]
+</a><br><br>
+<a href="https://github.com/NohEuijin/JPA-DW/wiki/%F0%9F%90%B6%EC%B9%B4%EC%B9%B4%EC%98%A4(%EA%B2%B0%EC%A0%9C)"> 
+👣 [카카오(결제) WIKI로 이동]
+</a><br><br>
 <a href="https://github.com/NohEuijin/JPA-DW/wiki/%F0%9F%90%B6%EB%A6%AC%EB%B7%B0%EC%9E%91%EC%84%B1(%EA%B2%B0%EC%A0%9C-%EC%99%84%EB%A3%8C-%ED%9B%84)"> 
 👣 [리뷰작성(결제완료후) WIKI로 이동]
 </a>
-
-
-
-
-<a href=""> 
-👣 [자유게시판 WIKI로 이동]
-</a><br><br>
 
 ## 🔗팀 구성
 **Producer Git-hut Page 노의진**
